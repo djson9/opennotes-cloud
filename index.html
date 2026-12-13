@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfbfd">
+  <title>OpenNotes — Markdown notes for Mac and iPhone</title>
+  <meta name="description" content="Write in plain Markdown on Mac and iPhone. Organize local files in folders and sync with end-to-end encryption when you choose.">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M2 7V5.7A1.7 1.7 0 0 1 3.7 4h5.8l2.3 2.5h8.4A1.8 1.8 0 0 1 22 8.3v10a1.7 1.7 0 0 1-1.7 1.7H3.7A1.7 1.7 0 0 1 2 18.3V7Zm0 2h20"/></symbol>
+    <symbol id="files" viewBox="0 0 24 24"><rect x="7" y="3" width="14" height="15" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h11M10.5 8h7m-7 4h5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></symbol>
+    <symbol id="sidebar" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 4v16M5 8h1m-1 4h1"/></symbol>
+    <symbol id="arrows" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 16.5-3L21 9m0-6v6h-6m6 5a9 9 0 0 1-16.5 3L3 15m0 6v-6h6"/></symbol>
+    <symbol id="coast" viewBox="0 0 700 272">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7977cc"/><stop offset=".54" stop-color="#d3b1df"/><stop offset=".88" stop-color="#ffbd98"/></linearGradient>
+        <linearGradient id="water" x2=".27" y2="1"><stop stop-color="#f3c6bf"/><stop offset=".46" stop-color="#9c9ee4"/><stop offset="1" stop-color="#5b69b8"/></linearGradient>
+        <path id="pine" d="M0 0-6 14-3 13-10 27-5 25-13 40-3 38-3 46H2V38L12 40 5 25 10 27 3 13 6 14Z"/>
+      </defs>
+      <path fill="url(#sky)" d="M0 0h700v272H0z"/>
+      <circle cx="449" cy="126" r="52" fill="#ffefcb"/>
+      <path fill="#ffe0d8" opacity=".56" d="M280 85h133l-24-3-12-6-27 2-24 4Zm203 30h153l-26-5-40 1-23-5-20 4ZM26 66h150l-30-3-25-5-16 1-26-4-24 7Z"/>
+      <path fill="#9d87c2" d="m0 108 69 9 51 19 56 1 35 14 25 1 80 27 90 7 78-20 39-3 87-32 90-18v85H0Z"/>
+      <path fill="url(#water)" d="M0 171h700v101H0z"/>
+      <path fill="#ffe0c0" d="M369 172h159l-102 4 74 3-77 4 89 6-127-3 54-5-48-3Zm44 21h48l39 6-67-1Zm31 12h81l-52 5Z"/>
+      <path fill="#6864ad" d="m700 122-42 15-57 5-35 16-46 12-20 7h200Z"/>
+      <path fill="#414584" d="m700 140-46 9-41 15-22 14-24 7-17 13 150-7Z"/>
+      <path fill="#f1ddef" opacity=".84" d="m273 208 122 1-58 4Zm285-25 78 1-130 4Zm-93 49 96-4-12 4-97 2Z"/>
+      <path fill="#444983" d="m0 85 57 28 73 13 35 23 50 12 28-2 34 16 19 19 30 12 19 19 29 16-374 18Z"/>
+      <g fill="#313267"><use href="#pine" x="14" y="61"/><use href="#pine" x="37" y="78"/><use href="#pine" x="52" y="72"/><use href="#pine" x="81" y="90"/><use href="#pine" x="92" y="96"/><use href="#pine" x="115" y="93"/><use href="#pine" x="140" y="107"/></g>
+      <path fill="#fff1d2" d="M186 161v-22h53v22zm45 6 6-65h15l8 65Z"/>
+      <path fill="#c36d70" d="m178 140 16-15h35l9 15zm54-44 13-10 12 10zm4 18h17l1 10h-19Z"/>
+      <path fill="#353467" d="M203 145h8v14h-8zm39-12h4v8h-4zm-10-32h25v4h-25zm4-5h17v5h-17z"/>
+      <path fill="#ffda77" d="M239 96h10v5h-10z"/>
+      <path fill="#2d3163" d="m0 89 83 46 34 3 37 11 71 8 41 6 13 14-72 8 28 16-135 60L0 252Z"/>
+      <path fill="#171e48" d="m0 144 70 28 33 5 70 31 86 13 65 31 68 20H0Zm700 44-31 12-76 13-87 42-61 17h255Z"/>
+      <g fill="#121b40"><use href="#pine" transform="translate(16 86) scale(2.6)"/><use href="#pine" transform="translate(48 117) scale(2)"/><use href="#pine" transform="translate(656 153) scale(2)"/><use href="#pine" transform="translate(685 117) scale(2.4)"/></g>
+      <path fill="none" stroke="#363366" stroke-width="3" d="M306 57q10 1 14 7 3-7 12-8m21 3q7 1 11 5 4-5 11-6m-57 20q6 0 9 4 3-5 9-5"/>
+    </symbol>
+  </svg>
+
+  <header class="nav wrap">
+    <a class="brand" href="/" aria-label="OpenNotes home"><img src="/icon.svg" alt="" width="34" height="34">OpenNotes</a>
+    <nav aria-label="Main">
+      <a href="#preview">Preview</a>
+      <a href="#sync">Sync</a>
+      <a href="#source">Open source</a>
+    </nav>
+    <span class="private">Private preview</span>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Your notes. <em>Your files.</em></h1>
+      <p>Native Markdown notes for Mac and iPhone. Keep your files on your devices with end-to-end encrypted sync.</p>
+      <a class="cta" href="#preview">Explore the app <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </section>
+
+    <section id="preview" class="wrap" aria-label="Interactive app preview">
+      <div class="stage">
+        <div class="mac">
+          <aside class="sidebar">
+            <div class="mac-bar"><span class="lights"></span><svg class="icon" aria-hidden="true"><use href="#sidebar"/></svg></div>
+            <div class="vault">My Vault</div>
+            <div id="folders" aria-label="Mac folders"></div>
+          </aside>
+          <div class="notes-pane">
+            <label class="search"><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input id="query" type="search" placeholder="Search notes" aria-label="Search sample notes"></label>
+            <div id="notes" aria-label="Mac notes"></div>
+          </div>
+          <div class="editor">
+            <div class="toolbar"><span id="path">Travel</span><button id="format" aria-pressed="false">Markdown</button></div>
+            <article id="document"></article>
+          </div>
+        </div>
+        <div class="phone">
+          <div class="phone-bar" aria-hidden="true"><span>9:41</span><i></i>
+            <svg viewBox="0 0 40 12"><path d="M0 11V8h3v3zm4 0V6h3v5zm4 0V4h3v7zm4 0V1h3v10Z"/><rect x="20" y="2" width="18" height="9" rx="2" fill="none" stroke="currentColor"/><rect x="21.5" y="3.5" width="15" height="6" rx="1"/></svg>
+          </div>
+          <div id="phone-screen" aria-label="iPhone preview"></div>
+        </div>
+      </div>
+      <p class="guide">Try the sample vault. <span class="desktop-guide">Choose a folder, search your notes or switch to Markdown.</span><span class="mobile-guide">Tap Folders to explore more notes.</span></p>
+    </section>
+
+    <section class="native wrap" aria-labelledby="native-title">
+      <h2 id="native-title">At home on <em>both devices.</em></h2>
+      <p>Browse folders side by side on your Mac. On iPhone, tap through the same tree one level at a time. Each note is a plain <code>.md</code> file you can open in another editor.</p>
+    </section>
+    <section id="sync">
+      <div class="wrap sync-layout">
+        <div>
+          <h2>Offline edits,<br><em>together again.</em></h2>
+          <p>After signing in, keep writing offline on either device. When you choose <strong>Sync Now</strong>, <a href="https://automerge.org/">Automerge</a> combines independent edits to the same note.</p>
+          <p>Sync top-level notes and their linked attachments, or turn on <strong>Sync Nested Folders</strong> on both devices to include your whole folder tree.</p>
+        </div>
+        <div class="merge">
+          <div class="merge-title"><span>Photo walk.md</span><span>Offline edits</span></div>
+          <div class="draft"><b>Mac</b><span>Add tide pools to the shot list.</span></div>
+          <div class="draft"><b>iPhone</b><span>Meet at the pier at 9 AM.</span></div>
+          <button id="merge" class="cta" aria-controls="result"><svg class="icon" aria-hidden="true"><use href="#arrows"/></svg><span>Try Sync Now</span></button>
+          <p id="result" aria-live="polite">Try this example with two edits to one note.</p>
+        </div>
+      </div>
+    </section>
+    <section class="lower wrap">
+      <div>
+        <svg class="icon" aria-hidden="true"><use href="#lock"/></svg>
+        <h2>End-to-end encrypted sync.</h2>
+        <p>OpenNotes encrypts changes before they leave your device. The server receives ciphertext. Your vault keys stay on your devices, and your local Markdown stays readable.</p>
+        <p>Keep your recovery code somewhere safe. Signing in alone won’t unlock a locked vault.</p>
+      </div>
+      <div id="source">
+        <img src="/icon.svg" width="34" height="34" alt="">
+        <h2>Open-source roots.</h2>
+        <p>OpenNotes builds on the native Mac and iPhone editors in <a href="https://github.com/glushchenko/fsnotes">FSNotes</a>, released under the MIT license, and the open-source <a href="https://automerge.org/">Automerge</a> sync engine.</p>
+        <p>The OpenNotes fork is in private preview.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="/"><img src="/icon.svg" width="28" height="28" alt="">OpenNotes</a><a href="#preview">Back to preview ↑</a></footer>
+</body>
+</html>
